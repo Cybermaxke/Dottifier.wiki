@@ -12,3 +12,8 @@ OOOOO  O   O  O
 O   O  O   O  O   O
 O   O  OOOO    OOO 
 ```
+Or using the ':small-dots' (default):
+```
+⡔⠑⡄⢸⣉⡱⠀⡎⠉⠂⠀
+⠏⠉⠇⠸⠤⠜⠀⠣⠤⠂⠀
+```
