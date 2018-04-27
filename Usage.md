@@ -1,0 +1,1 @@
+This page explains how to use all the commands that are provided by the Dottifier module.
