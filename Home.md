@@ -1,7 +1,13 @@
-Welcome to the DottifyText wiki!
+Welcome to the Dottifier wiki!
 
+## About
 This project is a Powershell Cmdlet which allows you to generate larger text by using a specific character. By default are these 'dots', to be more specific braille dots.
 
+## Getting started
+1. [Installation](https://github.com/Cybermaxke/Dottifier/wiki/Installation)
+2. [Usage](https://github.com/Cybermaxke/Dottifier/wiki/Usage)
+
+## Examples
 For example, transforming `ABC` with the character `O` will output (using the default font):
 ```
   O    OOOO    OOO 
@@ -17,6 +23,7 @@ Or using the ':small-dots' (default):
 ⡔⠑⡄⢸⣉⡱⢀⡎⠉⠂⢀
 ⠏⠉⠇⠸⠤⠜⢀⠣⠤⠂⢀
 ```
+Or increasing the amount dots used by each character.
 ```
 ⣿⣿⣿⣿⣿⣿⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⣿⣿⣿⣿⢀⢀⢀⢀⢀⢀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢀⢀⢀⢀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢀⢀⢀⢀⣿⣿⣿⣿⣿⣿⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀
 ⣿⣿⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀⣿⣿⢀⢀⢀⢀⢀⢀⢀⢀
