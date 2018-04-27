@@ -8,7 +8,7 @@ This project is a Powershell Cmdlet which allows you to generate larger text by 
 2. [Usage](https://github.com/Cybermaxke/Dottifier/wiki/Usage)
 
 ## Examples
-For example, transforming `ABC` with the character `O` will output (using the default font):
+For example, transforming `ABC` with the character `O` (default) will output (using the default font):
 ```
   O    OOOO    OOO 
  O O   O   O  O   O
@@ -18,7 +18,7 @@ OOOOO  O   O  O
 O   O  O   O  O   O
 O   O  OOOO    OOO 
 ```
-Or using the ':small-dots' (default):
+Or using the ':small-dots':
 ```
 ⡔⠑⡄⢸⣉⡱⢀⡎⠉⠂⢀
 ⠏⠉⠇⠸⠤⠜⢀⠣⠤⠂⢀
