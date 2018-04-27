@@ -184,24 +184,24 @@ Output:
 ```
 
 _**Example 2:**_
-<br/>`Get-Dottified -Text "Another" -Format "X" -Size 2`
+<br/>`Get-Dottified -Text "Again" -Format "X" -Size 2`
 
 Output:
 ```
-    XX        XX      XX      XXXXXX      XXXXXXXXXX    XX      XX    XXXXXXXXXX    XXXXXXXX
-    XX        XX      XX      XXXXXX      XXXXXXXXXX    XX      XX    XXXXXXXXXX    XXXXXXXX
-  XX  XX      XX      XX    XX      XX        XX        XX      XX    XX            XX      XX
-  XX  XX      XX      XX    XX      XX        XX        XX      XX    XX            XX      XX
-XX      XX    XXXX    XX    XX      XX        XX        XX      XX    XX            XX      XX
-XX      XX    XXXX    XX    XX      XX        XX        XX      XX    XX            XX      XX
-XX      XX    XX  XX  XX    XX      XX        XX        XXXXXXXXXX    XXXXXX        XXXXXXXX
-XX      XX    XX  XX  XX    XX      XX        XX        XXXXXXXXXX    XXXXXX        XXXXXXXX
-XXXXXXXXXX    XX    XXXX    XX      XX        XX        XX      XX    XX            XX  XX
-XXXXXXXXXX    XX    XXXX    XX      XX        XX        XX      XX    XX            XX  XX
-XX      XX    XX      XX    XX      XX        XX        XX      XX    XX            XX    XX
-XX      XX    XX      XX    XX      XX        XX        XX      XX    XX            XX    XX
-XX      XX    XX      XX      XXXXXX          XX        XX      XX    XXXXXXXXXX    XX      XX
-XX      XX    XX      XX      XXXXXX          XX        XX      XX    XXXXXXXXXX    XX      XX
+    XX          XXXXXX          XX            XX        XX      XX
+    XX          XXXXXX          XX            XX        XX      XX
+  XX  XX      XX      XX      XX  XX          XX        XX      XX
+  XX  XX      XX      XX      XX  XX          XX        XX      XX
+XX      XX    XX            XX      XX        XX        XXXX    XX
+XX      XX    XX            XX      XX        XX        XXXX    XX
+XX      XX    XX  XXXX      XX      XX        XX        XX  XX  XX
+XX      XX    XX  XXXX      XX      XX        XX        XX  XX  XX
+XXXXXXXXXX    XX      XX    XXXXXXXXXX        XX        XX    XXXX
+XXXXXXXXXX    XX      XX    XXXXXXXXXX        XX        XX    XXXX
+XX      XX    XX      XX    XX      XX        XX        XX      XX
+XX      XX    XX      XX    XX      XX        XX        XX      XX
+XX      XX      XXXXXX      XX      XX        XX        XX      XX
+XX      XX      XXXXXX      XX      XX        XX        XX      XX
 ```
 
 ### Help
