@@ -1,7 +1,7 @@
 Welcome to the Dottifier wiki!
 
 ## About
-This project is a Powershell Cmdlet which allows you to generate larger text by using a specific character. By default are these 'dots', to be more specific braille dots.
+This project is a Powershell Cmdlet which allows you to generate larger text by using a specific character. By default are these 'dots', but also more patterns like braille dots are usable.
 
 ## Getting started
 1. [Installation](https://github.com/Cybermaxke/Dottifier/wiki/Installation)
